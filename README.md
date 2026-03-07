@@ -1,3 +1,10 @@
 # RClass
 
-Materials and resources for an R programming class.
+Starter project for an R programming course (work in progress).
+
+## What's Here
+- Introductory R scripts (`RScripts/`)
+- Exported plots (`Plots/`)
+
+## Tech Stack
+- **Language:** R
